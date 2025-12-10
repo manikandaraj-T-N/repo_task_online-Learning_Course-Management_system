@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: #111;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.btn-primary {
+    padding: 8px 14px;
+    background: #007bff;
+    border-radius: 5px;
+    color: white;
+}
+
+/* DETAILS PAGE */
+.details-container {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+}
+
+.details-container .left {
+    width: 40%;
+}
+
+.details-container .right {
+    width: 60%;
+}
+
+.details-container img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.enroll-btn {
+    background: #007bff;
+    padding: 12px 20px;
+    border: none;
+    color: white;
+    margin-top: 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.enroll-btn:hover {
+    background: #005fcc;
+}
+
+/* MODULE LIST */
+#courseModules li {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    .details-container {
+        flex-direction: column;
+    }
+
+    .details-container .left,
+    .details-container .right {
+        width: 100%;
+    }
+}

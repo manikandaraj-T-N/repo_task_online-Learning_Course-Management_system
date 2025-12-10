@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instructor Dashboard</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav>Instructor Dashboard</nav>
+
+<div class="container">
+    <h2 id="welcomeText"></h2>
+
+    <a href="index.html" class="btn">View Courses</a>
+    <br><br>
+    <button onclick="logout()" class="btn">Logout</button>
+</div>
+
+<script>
+// Ensure active user exists and is valid
+const _instJson = localStorage.getItem('activeUser');
+if (!_instJson) {
+    location.href = 'login.html';
+} else {
+    try {
+        const user = JSON.parse(_instJson);
+        if (!user || !user.name) throw new Error('Invalid user');
+        document.getElementById('welcomeText').textContent = 'Hello Instructor, ' + user.name;
+    } catch (err) {
+        console.warn('Invalid activeUser:', err);
+        localStorage.removeItem('activeUser');
+        location.href = 'login.html';
+    }
+}
+
+function logout() {
+    localStorage.removeItem("activeUser");
+    location.href = "login.html";
+}
+</script>
+
+</body>
+</html>

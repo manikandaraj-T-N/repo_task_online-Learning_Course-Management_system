@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Details</title>
+
+    <link rel="stylesheet" href="assets/css/details.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">LearnX</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a class="btn-primary" href="register.html">Register</a></li>
+        </ul>
+
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- COURSE DETAILS SECTION -->
+    <section class="details-container">
+        <div class="left">
+            <img id="courseImage" src="" alt="Course Image">
+
+            <h2 id="courseTitle"></h2>
+            <p id="courseInstructor"></p>
+            <p id="courseCategory"></p>
+            <h3 id="coursePrice"></h3>
+
+            <button class="enroll-btn">Enroll Now</button>
+        </div>
+
+        <div class="right">
+            <h2>About This Course</h2>
+            <p id="courseDescription"></p>
+
+            <h2>Course Modules</h2>
+            <ul id="courseModules"></ul>
+        </div>
+    </section>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/details.js"></script>
+</body>
+</html>

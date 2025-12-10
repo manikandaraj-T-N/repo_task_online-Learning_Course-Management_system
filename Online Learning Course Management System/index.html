@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Learning System</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">LearnX</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html" class="btn-primary">Register</a></li>
+        </ul>
+
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="hero-text">
+            <h1>Learn Anytime, Anywhere</h1>
+            <p>Your future begins with the click of a button. Explore 100+ courses.</p>
+            <a href="#courses" class="btn-primary">Browse Courses</a>
+        </div>
+    </header>
+
+    <!-- FEATURED COURSES -->
+    <section id="courses" class="courses-section">
+        <h2>Featured Courses</h2>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+                <img src="assets/img/course1.jpg" alt="Course">
+                <h3>Fullstack Web Development</h3>
+                <p>Learn HTML, CSS, JavaScript, and backend.</p>
+                <span>₹499</span>
+            </div>
+
+            <div class="course-card">
+                <img src="assets/img/course2.jpg" alt="Course">
+                <h3>Java Programming Mastery</h3>
+                <p>Object-oriented concepts + hands-on projects.</p>
+                <span>₹299</span>
+            </div>
+
+            <div class="course-card">
+                <img src="assets/img/course3.jpg" alt="Course">
+                <h3>Python Data Science</h3>
+                <p>Pandas, NumPy, ML basics & projects.</p>
+                <span>₹599</span>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+
+    <link rel="stylesheet" href="assets/css/dashboard_student.css">
+</head>
+<body>
+
+    <!-- HAMBURGER MENU -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle sidebar" aria-controls="sidebar">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <h2 class="logo">LearnX</h2>
+
+        <ul class="menu">
+            <li class="active">Dashboard</li>
+            <li>Enrolled Courses</li>
+            <li>Upcoming Classes</li>
+            <li>Settings</li>
+            <li onclick="logout()">Logout</li>
+        </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+            <h2>Student Dashboard</h2>
+            <div class="profile">
+                <img src="assets/img/profile.png" alt="">
+                <span id="studentName">Student</span>
+            </div>
+        </header>
+
+        <!-- ENROLLED COURSES -->
+        <section class="enrolled">
+            <h3>Enrolled Courses</h3>
+            <div id="courseList" class="course-grid"></div>
+        </section>
+
+        <!-- UPCOMING CLASSES -->
+        <section class="upcoming">
+            <h3>Upcoming Classes</h3>
+            <div id="classList" class="class-grid"></div>
+        </section>
+    </main>
+
+    <script src="assets/js/dashboard_student.js"></script>
+</body>
+</html>

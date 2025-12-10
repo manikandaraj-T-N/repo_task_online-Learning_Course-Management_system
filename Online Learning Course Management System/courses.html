@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Courses</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">LearnX</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html" class="active">Courses</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html" class="btn-primary">Register</a></li>
+        </ul>
+
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- PAGE TITLE -->
+    <header class="page-header">
+        <h1>Explore Courses</h1>
+        <p>Find the right course for your learning journey</p>
+    </header>
+
+    <!-- SEARCH + FILTER -->
+    <div class="filters">
+        <input type="text" id="searchBox" placeholder="Search courses..." aria-label="Search courses">
+
+        <label for="categoryFilter" class="visually-hidden">Category</label>
+        <select id="categoryFilter" aria-label="Filter by category">
+            <option value="all">All Categories</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Programming">Programming</option>
+            <option value="Data Science">Data Science</option>
+        </select>
+    </div>
+
+    <!-- COURSE GRID -->
+    <section class="courses-section">
+        <div class="course-grid" id="courseGrid"></div>
+    </section>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/courses.js"></script>
+</body>
+</html>
